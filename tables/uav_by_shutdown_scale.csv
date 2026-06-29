@@ -1,0 +1,6 @@
+﻿shutdown_scale_group,n_days,mean_uav_reports,median_uav_reports,std_uav_reports,ci95_low,ci95_high
+0 regions,14,37.142857142857146,34.0,18.025013145656757,26.735524400459447,47.550189885254845
+1-2 regions,0,,,,,
+3-5 regions,0,,,,,
+6-10 regions,0,,,,,
+11+ regions,269,38.7546468401487,38.0,14.085533847677429,37.06377402170595,40.44551965859145

@@ -1,0 +1,16 @@
+﻿date,metric,value,keyword,source_url,collection_method,notes
+2026-06-27,catalog_channels_groups_world,2775629.0,,https://tgstat.com/,search_snippet_public,DuckDuckGo snippet for TGStat world catalog: 'More than 2 775 629 channels and groups'.
+2026-06-27,catalog_channels_groups_russia,2708742.0,,https://tgstat.ru/,search_snippet_public,DuckDuckGo snippet for TGStat Russia catalog: 'Более 2 708 742 каналов и чатов'.
+2026-06-27,analytics_channels_and_chats_count,3053000.0,,https://in.tgstat.com/ru/analytics,search_snippet_public,Search snippet: 'Статистика более 3053 тысяч Telegram-каналов и чатов'.
+,keyword_mentions,,мошенничество,https://en.tgstat.com/ru/channels/search,manual_tgstat_keyword_search_required,Public TGStat pages returned Cloudflare challenge from this environment; keyword counts require manual browser extraction.
+,keyword_mentions,,скам,https://en.tgstat.com/ru/channels/search,manual_tgstat_keyword_search_required,Public TGStat pages returned Cloudflare challenge from this environment; keyword counts require manual browser extraction.
+,keyword_mentions,,развод,https://en.tgstat.com/ru/channels/search,manual_tgstat_keyword_search_required,Public TGStat pages returned Cloudflare challenge from this environment; keyword counts require manual browser extraction.
+,keyword_mentions,,VPN,https://en.tgstat.com/ru/channels/search,manual_tgstat_keyword_search_required,Public TGStat pages returned Cloudflare challenge from this environment; keyword counts require manual browser extraction.
+,keyword_mentions,,YouTube,https://en.tgstat.com/ru/channels/search,manual_tgstat_keyword_search_required,Public TGStat pages returned Cloudflare challenge from this environment; keyword counts require manual browser extraction.
+,keyword_mentions,,Discord,https://en.tgstat.com/ru/channels/search,manual_tgstat_keyword_search_required,Public TGStat pages returned Cloudflare challenge from this environment; keyword counts require manual browser extraction.
+,keyword_mentions,,Instagram,https://en.tgstat.com/ru/channels/search,manual_tgstat_keyword_search_required,Public TGStat pages returned Cloudflare challenge from this environment; keyword counts require manual browser extraction.
+,channels_count,,,https://tgstat.ru/,manual_tgstat_browser_required,Structured time series unavailable from this environment due Cloudflare challenge and no public unauthenticated API.
+,posts_count,,,https://tgstat.ru/,manual_tgstat_browser_required,Structured time series unavailable from this environment due Cloudflare challenge and no public unauthenticated API.
+,audience_total,,,https://tgstat.ru/,manual_tgstat_browser_required,Structured time series unavailable from this environment due Cloudflare challenge and no public unauthenticated API.
+,subscriber_growth,,,https://tgstat.ru/,manual_tgstat_browser_required,Structured time series unavailable from this environment due Cloudflare challenge and no public unauthenticated API.
+,category_distribution,,,https://tgstat.ru/,manual_tgstat_browser_required,Structured time series unavailable from this environment due Cloudflare challenge and no public unauthenticated API.

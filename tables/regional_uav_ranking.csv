@@ -1,0 +1,99 @@
+﻿region,region_code,shutdown_days,uav_total,mean_pearson_r,mean_spearman_r,max_abs_pearson_r,max_abs_spearman_r,pearson_significant_lags,spearman_significant_lags,pearson_direction_consistency,spearman_direction_consistency,is_stable_positive_exception,is_stable_negative_exception
+Калужская область,RU-KLU,260,530.0,0.08015582096249636,0.08311795530565841,0.12523530223028895,0.1542359808705704,2,2,positive,positive,False,False
+Тверская область,RU-TVE,261,80.0,0.0731132344648973,0.0779299912383475,0.10932699117366224,0.11821443140756188,0,2,positive,positive,False,False
+Тульская область,RU-TUL,262,205.0,0.06475027384682593,0.056718193124816206,0.10981780728586667,0.1226412021647022,0,1,positive,mixed,False,False
+Орловская область,RU-ORL,203,165.0,0.06272817544830347,0.08247637762442644,0.14242858098632424,0.13935186750490217,1,2,mixed,positive,False,False
+Новгородская область,RU-NGR,197,57.0,0.06198578889375901,0.07116101681205171,0.17530105107997493,0.18571366194336825,1,2,mixed,positive,False,False
+Рязанская область,RU-RYA,249,134.0,0.056820282500334364,0.06087227601900265,0.13160375113769204,0.1553053973827655,1,1,mixed,mixed,False,False
+Ставропольский край,RU-STA,266,45.0,0.055551877947006924,0.06781673958890981,0.058671926906760846,0.07178376464051539,0,0,positive,positive,False,False
+Пензенская область,RU-PNZ,236,20.0,0.054333665876932,0.05054736119613259,0.10330710813515527,0.11324760459342763,0,0,mixed,mixed,False,False
+Брянская область,RU-BRY,221,562.0,0.052369965837489596,0.055729044730533875,0.11079796855112437,0.1027783404667185,0,0,mixed,positive,False,False
+Ленинградская область,RU-LEN,266,135.0,0.045325686086183835,0.054048492727052554,0.06949436428576222,0.08415187749012432,0,0,positive,positive,False,False
+Смоленская область,RU-SMO,260,106.0,0.043326594238262094,0.03435217739694129,0.08173925873165412,0.07870618091868582,0,0,mixed,mixed,False,False
+Ульяновская область,RU-ULY,265,34.0,0.03791594104572464,0.0336730973902472,0.06463878326996195,0.07779292198380149,0,0,positive,mixed,False,False
+Архангельская область,RU-ARK,258,4.0,0.03641078201661106,0.03641078201661105,0.037412009880920166,0.03741200988092016,0,0,positive,positive,False,False
+Краснодарский край,RU-KDA,269,699.0,0.034793621362408864,0.06647632367035224,0.09260595172349102,0.11429843254701641,0,0,mixed,mixed,False,False
+Санкт-Петербург,RU-SPE,269,25.0,0.029599298801275993,0.03900978150561028,0.031486253117932746,0.04149290874620201,0,0,positive,positive,False,False
+Пермский край,RU-PER,265,38.0,0.027354424717339183,0.004701059947944457,0.04529935827906038,0.06415586477775015,0,0,positive,mixed,False,False
+Московская область,RU-MOS,269,306.0,0.02707589707764323,0.05116630370629723,0.06879637702442538,0.11591838267797776,0,0,mixed,mixed,False,False
+Владимирская область,RU-VLA,244,35.0,0.025187393748498488,0.02626065744821219,0.07034920738888362,0.06547875983902424,0,0,mixed,mixed,False,False
+Челябинская область,RU-CHE,269,9.0,0.0241613657996815,0.028865639404635553,0.02570274829429934,0.030706049661809964,0,0,positive,positive,False,False
+Ярославская область,RU-YAR,268,55.0,0.02414196861238238,0.00985695711161421,0.04620709260189042,0.03130731190804469,0,0,mixed,mixed,False,False
+Кировская область,RU-KIR,224,6.0,0.020153586257569647,0.016332127479259086,0.0584911566073708,0.06169785887151341,0,0,mixed,mixed,False,False
+Астраханская область,RU-AST,233,78.0,0.018906432504067254,0.027537699215961997,0.051844596150477186,0.05443935132500085,0,0,mixed,mixed,False,False
+Иркутская область,RU-IRK,269,2.0,0.018157599157865374,0.018157599157865367,0.019316685232156405,0.019316685232156395,0,0,positive,positive,False,False
+Псковская область,RU-PSK,140,35.0,0.015666519673286684,0.03257376004176739,0.12483386967516025,0.14668855777888562,1,1,mixed,mixed,False,False
+Москва,RU-MOW,269,188.0,0.013185436561533065,0.08172627517056702,0.15585876173264973,0.12792074853986704,1,1,mixed,positive,False,False
+Костромская область,RU-KOS,166,16.0,0.007556619410940911,-0.0005686660943568595,0.07850457175298586,0.10098595298283553,0,0,mixed,mixed,False,False
+Свердловская область,RU-SVE,269,10.0,0.0033533654961924605,-0.01406060449721377,0.03129211787277819,0.08371980284947764,0,0,mixed,mixed,False,False
+Липецкая область,RU-LIP,218,98.0,0.0033472302098021983,-0.0001478388464653639,0.052577990967420184,0.0648669213519834,0,0,mixed,mixed,False,False
+Саратовская область,RU-SAR,269,119.0,-0.004667183687989931,-0.019512400291128253,0.057989650223002516,0.09123433693151832,0,0,mixed,mixed,False,False
+Самарская область,RU-SAM,268,115.0,-0.008499430657966609,0.01580434457169156,0.09959333701285317,0.10888889194639263,0,0,mixed,mixed,False,False
+Вологодская область,RU-VLG,256,27.0,-0.009364388908840098,-0.010016624543346484,0.04054560293711648,0.04329108370316287,0,0,mixed,mixed,False,False
+Ростовская область,RU-ROS,269,1028.0,-0.017127753041766725,-0.0420626795420878,0.024943997072966607,0.06222529730392065,0,0,mixed,negative,False,False
+Нижегородская область,RU-NIZ,267,99.0,-0.019529604845428046,-0.033388381821564,0.07601816629831339,0.10243385939674296,0,0,mixed,mixed,False,False
+Оренбургская область,RU-ORE,253,30.0,-0.020067082501447737,-0.03323340602485986,0.08113061117890599,0.07721875822305997,0,0,mixed,mixed,False,False
+Тамбовская область,RU-TAM,214,50.0,-0.031258592024417074,-0.017657669071238224,0.10116226748174852,0.11108788540699102,0,0,mixed,mixed,False,False
+Воронежская область,RU-VOR,264,279.0,-0.044973799673399976,-0.050269613608011486,0.08557076779564193,0.07729881861274614,0,0,negative,negative,False,False
+Курская область,RU-KRS,256,528.0,-0.04594152142668626,-0.016071348252427495,0.09630852761196149,0.09060445720054137,0,0,negative,mixed,False,False
+Волгоградская область,RU-VGG,267,222.0,-0.06060064760930635,-0.034792183464177215,0.11698836964517281,0.06980942439228316,0,0,negative,mixed,False,False
+Белгородская область,RU-BEL,250,3664.0,-0.06807390097408297,-0.07926935652078282,0.08401077402011334,0.09071689961334307,0,0,negative,negative,False,False
+Ивановская область,RU-IVA,257,2.0,-0.09587648756349665,-0.09587648756349669,0.1361193106092832,0.13611931060928326,4,4,mixed,mixed,False,False
+Тюменская область,RU-TYU,266,9.0,-0.17050761344186352,-0.17595777917814204,0.34550372843357163,0.38818539098976196,3,3,mixed,mixed,False,False
+Адыгея,,0,45.0,,,,,0,0,not_available,not_available,False,False
+Алтайский край,RU-ALT,243,0.0,,,,,0,0,not_available,not_available,False,False
+Амурская область,RU-AMU,196,0.0,,,,,0,0,not_available,not_available,False,False
+Башкортостан,,0,49.0,,,,,0,0,not_available,not_available,False,False
+Дагестан,,0,20.0,,,,,0,0,not_available,not_available,False,False
+Еврейская автономная область,RU-YEV,12,0.0,,,,,0,0,not_available,not_available,False,False
+Забайкальский край,RU-ZAB,222,0.0,,,,,0,0,not_available,not_available,False,False
+Ингушетия,,0,4.0,,,,,0,0,not_available,not_available,False,False
+Кабардино-Балкария,,0,3.0,,,,,0,0,not_available,not_available,False,False
+Калининградская область,RU-KGD,257,0.0,,,,,0,0,not_available,not_available,False,False
+Калмыкия,,0,14.0,,,,,0,0,not_available,not_available,False,False
+Камчатский край,RU-KAM,98,0.0,,,,,0,0,not_available,not_available,False,False
+Кемеровская область,RU-KEM,253,0.0,,,,,0,0,not_available,not_available,False,False
+Коми,,0,2.0,,,,,0,0,not_available,not_available,False,False
+Красноярский край,RU-KYA,268,0.0,,,,,0,0,not_available,not_available,False,False
+Крым и Севастополь,,0,822.0,,,,,0,0,not_available,not_available,False,False
+Курганская область,RU-KGN,188,0.0,,,,,0,0,not_available,not_available,False,False
+Магаданская область,RU-MAG,78,0.0,,,,,0,0,not_available,not_available,False,False
+Марий Эл,,0,4.0,,,,,0,0,not_available,not_available,False,False
+Мордовия,,0,5.0,,,,,0,0,not_available,not_available,False,False
+Мурманская область,RU-MUR,203,0.0,,,,,0,0,not_available,not_available,False,False
+Ненецкий автономный округ,RU-NEN,10,0.0,,,,,0,0,not_available,not_available,False,False
+Новосибирская область,RU-NVS,269,0.0,,,,,0,0,not_available,not_available,False,False
+Омская область,RU-OMS,266,0.0,,,,,0,0,not_available,not_available,False,False
+Приморский край,RU-PRI,267,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Адыгея,RU-AD,165,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Алтай,RU-AL,33,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Башкортостан,RU-BA,269,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Бурятия,RU-BU,149,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Дагестан,RU-DA,153,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Ингушетия,RU-IN,10,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Кабардино-Балкария,RU-KB,101,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Калмыкия,RU-KL,53,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Карачаево-Черкесия,RU-KC,67,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Карелия,RU-KR,122,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Коми,RU-KO,133,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Марий Эл,RU-ME,134,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Мордовия,RU-MO,125,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Саха (Якутия),RU-SA,201,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Северная Осетия - Алания,RU-SE,89,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Татарстан,RU-TA,269,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Тыва,RU-TY,25,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Удмуртия,RU-UD,258,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Хакасия,RU-KK,130,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Чечня,RU-CE,49,0.0,,,,,0,0,not_available,not_available,False,False
+Республика Чувашия,RU-CU,241,0.0,,,,,0,0,not_available,not_available,False,False
+Сахалинская область,RU-SAK,167,0.0,,,,,0,0,not_available,not_available,False,False
+Северная Осетия — Алания,,0,15.0,,,,,0,0,not_available,not_available,False,False
+Татарстан,,0,42.0,,,,,0,0,not_available,not_available,False,False
+Томская область,RU-TOM,226,0.0,,,,,0,0,not_available,not_available,False,False
+Удмуртия,,0,8.0,,,,,0,0,not_available,not_available,False,False
+Хабаровский край,RU-KHA,268,0.0,,,,,0,0,not_available,not_available,False,False
+Ханты-Мансийский автономный округ,RU-KHM,255,0.0,,,,,0,0,not_available,not_available,False,False
+Чечня,,0,30.0,,,,,0,0,not_available,not_available,False,False
+Чувашия,,0,33.0,,,,,0,0,not_available,not_available,False,False
+Чукотский автономный округ,RU-CHU,10,0.0,,,,,0,0,not_available,not_available,False,False
+Ямало-Ненецкий автономный округ,RU-YAN,247,0.0,,,,,0,0,not_available,not_available,False,False

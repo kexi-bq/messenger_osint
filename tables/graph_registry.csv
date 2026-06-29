@@ -1,0 +1,11 @@
+﻿graph_file,dataset,query,geo,source_url,source_note
+google_trends_chatgpt.png,Google Trends,ChatGPT,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_deepseek.png,Google Trends,DeepSeek,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_discord.png,Google Trends,Discord,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_instagram.png,Google Trends,Instagram,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_max.png,Google Trends,MAX,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_rutube.png,Google Trends,Rutube,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_telegram.png,Google Trends,Telegram,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_vk_видео.png,Google Trends,VK Видео,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_vpn.png,Google Trends,VPN,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"
+google_trends_youtube.png,Google Trends,YouTube,RU,https://trends.google.com/trends/,"Выгрузка через pytrends interest_over_time(), агрегирование по месяцам"

@@ -1,0 +1,7 @@
+source_id,source_type,organization,title_or_description,url,accessed_utc,coverage,notes
+SRC001,official,Роскомнадзор,Ограничение доступа к Instagram,https://rkn.gov.ru/press/news/news74176.htm,2026-06-27T10:40:00Z,chronology,Подтверждено по заголовку страницы; нужна локальная архивация текста.
+SRC002,media,ТАСС,Материал о блокировке Facebook/Twitter,https://tass.ru/obschestvo/13938325,2026-06-27T10:40:00Z,chronology,Использовать как крупное СМИ рядом с официальным источником.
+SRC003,official,Мосгорсуд,Карточка дела по Telegram,https://www.mos-gorsud.ru/rs/taganskij/services/cases/civil/details/43b1ba5b-a2f8-4f2c-9f92-e663ee1f5b65,2026-06-27T10:40:00Z,chronology,Содержит данные о решении суда 2018-04-13.
+SRC004,official,Ростелеком,Сообщение о деградации оборудования Google Global Cache,https://www.company.rt.ru/press/news/d471507/,2026-06-27T10:40:00Z,YouTube,Официальное корпоративное сообщение.
+SRC005,official,Роскомнадзор,О мессенджере Телеграмм,https://rkn.gov.ru/press/news/news73050.htm,2026-06-27T10:55:00Z,chronology,Официальная новость РКН о снятии ограничений с Telegram.
+SRC006,platform,Google Trends,Интерес к поисковым запросам в РФ,https://trends.google.com/trends/,2026-06-27T10:55:00Z,trends,Выгрузка выполнена через pytrends по запросам VPN/Telegram/YouTube/Discord/Instagram/ChatGPT/DeepSeek/Rutube/VK Видео/MAX.

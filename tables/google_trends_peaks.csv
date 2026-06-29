@@ -1,0 +1,11 @@
+﻿query,peak_month,peak_value,source
+ChatGPT,2025-04-01,38.0,Google Trends via pytrends; monthly mean from interest_over_time()
+DeepSeek,2025-05-01,45.0,Google Trends via pytrends; monthly mean from interest_over_time()
+Discord,2024-10-01,19.0,Google Trends via pytrends; monthly mean from interest_over_time()
+Instagram,2019-07-01,28.0,Google Trends via pytrends; monthly mean from interest_over_time()
+MAX,2026-04-01,100.0,Google Trends via pytrends; monthly mean from interest_over_time()
+Rutube,2025-01-01,63.0,Google Trends via pytrends; monthly mean from interest_over_time()
+Telegram,2026-03-01,46.0,Google Trends via pytrends; monthly mean from interest_over_time()
+VK Видео,2025-12-01,11.0,Google Trends via pytrends; monthly mean from interest_over_time()
+VPN,2026-04-01,58.0,Google Trends via pytrends; monthly mean from interest_over_time()
+YouTube,2018-01-01,100.0,Google Trends via pytrends; monthly mean from interest_over_time()

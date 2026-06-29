@@ -1,0 +1,1685 @@
+{
+  "total_amount_of_outages": 38467,
+  "scheduled_amount_of_outages": 2,
+  "outages_by_month_shutdowns": [
+    {
+      "year": 2025,
+      "month": 0,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "amount_all": 1,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "amount_all": 71,
+      "amount_scheduled": 2
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "amount_all": 681,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "amount_all": 1968,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "amount_all": 2099,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "amount_all": 1635,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "amount_all": 1240,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "amount_all": 1693,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "amount_all": 1823,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 0,
+      "amount_all": 2055,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "amount_all": 1846,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "amount_all": 2042,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "amount_all": 1919,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "amount_all": 1960,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "amount_all": 1637,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    }
+  ],
+  "outages_by_month_whitelists": [
+    {
+      "year": 2025,
+      "month": 0,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 1,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 2,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 3,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 4,
+      "amount_all": 0,
+      "amount_scheduled": 2
+    },
+    {
+      "year": 2025,
+      "month": 5,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 6,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 7,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 8,
+      "amount_all": 362,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 9,
+      "amount_all": 1217,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 10,
+      "amount_all": 1337,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2025,
+      "month": 11,
+      "amount_all": 1628,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 0,
+      "amount_all": 1859,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 1,
+      "amount_all": 1687,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 2,
+      "amount_all": 1951,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 3,
+      "amount_all": 1880,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 4,
+      "amount_all": 1944,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 5,
+      "amount_all": 1626,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 6,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 7,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 8,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 9,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 10,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    },
+    {
+      "year": 2026,
+      "month": 11,
+      "amount_all": 0,
+      "amount_scheduled": 0
+    }
+  ],
+  "amount_of_reports": 1762,
+  "amount_of_types_of_outages": 11,
+  "map_data_shutdowns": [
+    {
+      "name": "RU-ALT",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ALT",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-AMU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-AMU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ARK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ARK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-AST",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-AST",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-BEL",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-BEL",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-BRY",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-BRY",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VLA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VLA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VGG",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VGG",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VLG",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VLG",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VOR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-VOR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ZAB",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ZAB",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-IVA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-IVA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-IRK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-IRK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KGD",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KGD",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KLU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KLU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KEM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KEM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KIR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KIR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KOS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KOS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KDA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KDA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KYA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KYA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KGN",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KGN",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KRS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KRS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-LEN",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-LEN",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-LIP",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-LIP",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MOW",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MOW",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MOS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MOS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MUR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MUR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-NIZ",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-NIZ",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-NVS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-NVS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-OMS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-OMS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ORE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ORE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ORL",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ORL",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PNZ",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PNZ",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PER",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PER",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PRI",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PRI",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PSK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-PSK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-AD",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-AD",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-BA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-BA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-DA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-DA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MO",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-MO",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-UD",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-UD",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KK",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-CU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-CU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ROS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ROS",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-RYA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-RYA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SAM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SAM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SPE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SPE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SAR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SAR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SVE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SVE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SMO",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-SMO",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-STA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-STA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TVE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TVE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TOM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TOM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TUL",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TUL",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TYU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-TYU",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ULY",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-ULY",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KHA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KHA",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KHM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-KHM",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-CHE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-CHE",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-YAN",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-YAN",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-YAR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    },
+    {
+      "name": "RU-YAR",
+      "amount_of_incidents": 1,
+      "sd_type": 11
+    }
+  ],
+  "map_data_whitelists": [
+    {
+      "name": "RU-ALT",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-AMU",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-ARK",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-AST",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-BEL",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-BRY",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-VLA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-VGG",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-VLG",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-VOR",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-ZAB",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-IVA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-IRK",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KGD",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KLU",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KEM",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KIR",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KOS",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KDA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KYA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KGN",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KRS",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-LEN",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-LIP",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-MOW",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-MOS",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-MUR",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-NIZ",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-NVS",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-OMS",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-ORE",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-ORL",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-PNZ",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-PER",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-PRI",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-PSK",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-AD",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-BA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-DA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-MO",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-SE",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-TA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-UD",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KK",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-CU",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-ROS",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-RYA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-SAM",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-SPE",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-SAR",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-SVE",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-SMO",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-STA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-TVE",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-TOM",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-TUL",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-TYU",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-ULY",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KHA",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-KHM",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-CHE",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-YAN",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    },
+    {
+      "name": "RU-YAR",
+      "amount_of_incidents": 1,
+      "sd_type": 27
+    }
+  ],
+  "sd_type_whitelists": [
+    {
+      "id": 27,
+      "name": "Частичный шатдаун мобильного интернета и белые списки",
+      "color": "#E11429",
+      "map_priority": 1,
+      "display_type": 1,
+      "rewrite_visual_all": false
+    }
+  ],
+  "sd_type_shutdowns": [
+    {
+      "id": 11,
+      "name": "Частичный шатдаун мобильного интернета",
+      "color": "#FF7208",
+      "map_priority": 1,
+      "display_type": 1,
+      "rewrite_visual_all": true
+    }
+  ],
+  "sd_type": [
+    {
+      "id": 7,
+      "name": "Сбой",
+      "color": "#AACCAA",
+      "map_priority": 0,
+      "display_type": 0
+    },
+    {
+      "id": 45,
+      "name": "Полный локальный шатдаун мобильного интернета",
+      "color": "#AACCAA",
+      "map_priority": 1,
+      "display_type": 1
+    },
+    {
+      "id": 48,
+      "name": "СМС-сообщения",
+      "color": "#9655A8",
+      "map_priority": 0,
+      "display_type": 0
+    },
+    {
+      "id": 27,
+      "name": "Частичный шатдаун мобильного интернета и белые списки",
+      "color": "#E11429",
+      "map_priority": 1,
+      "display_type": 1
+    },
+    {
+      "id": 10,
+      "name": "Частичный шатдаун мобильного и проводного интернета",
+      "color": "#E11429",
+      "map_priority": 2,
+      "display_type": 0
+    },
+    {
+      "id": 11,
+      "name": "Частичный шатдаун мобильного интернета",
+      "color": "#FF7208",
+      "map_priority": 1,
+      "display_type": 1
+    },
+    {
+      "id": 9,
+      "name": "Частичный шатдаун мобильной связи (голосовая)",
+      "color": "#AACCAA",
+      "map_priority": 0,
+      "display_type": 0
+    },
+    {
+      "id": 38,
+      "name": "Частичный шатдаун мобильного интернета и голосовой связи",
+      "color": "#AACCAA",
+      "map_priority": 0,
+      "display_type": 0
+    },
+    {
+      "id": 12,
+      "name": "Частичный шатдаун проводного интернета",
+      "color": "#FF7208",
+      "map_priority": 1,
+      "display_type": 2
+    },
+    {
+      "id": 46,
+      "name": "Блэкаут локальный",
+      "color": "#AACCAA",
+      "map_priority": 1,
+      "display_type": 1
+    },
+    {
+      "id": 49,
+      "name": "Частичный шатдаун мобильного интернета legacy",
+      "color": "#AACCAA",
+      "map_priority": 0,
+      "display_type": 0
+    }
+  ],
+  "regions_list": [
+    {
+      "name": "Мурманская область",
+      "to_map_connection": "RU-MUR"
+    },
+    {
+      "name": "Рязанская область",
+      "to_map_connection": "RU-RYA"
+    },
+    {
+      "name": "Забайкальский край",
+      "to_map_connection": "RU-ZAB"
+    },
+    {
+      "name": "Пермский край",
+      "to_map_connection": "RU-PER"
+    },
+    {
+      "name": "Республика Дагестан",
+      "to_map_connection": "RU-DA"
+    },
+    {
+      "name": "Республика Бурятия",
+      "to_map_connection": "RU-BU"
+    },
+    {
+      "name": "Липецкая область",
+      "to_map_connection": "RU-LIP"
+    },
+    {
+      "name": "Ленинградская область",
+      "to_map_connection": "RU-LEN"
+    },
+    {
+      "name": "Новгородская область",
+      "to_map_connection": "RU-NGR"
+    },
+    {
+      "name": "Томская область",
+      "to_map_connection": "RU-TOM"
+    },
+    {
+      "name": "Ставропольский край",
+      "to_map_connection": "RU-STA"
+    },
+    {
+      "name": "Омская область",
+      "to_map_connection": "RU-OMS"
+    },
+    {
+      "name": "Самарская область",
+      "to_map_connection": "RU-SAM"
+    },
+    {
+      "name": "Республика Тыва",
+      "to_map_connection": "RU-TY"
+    },
+    {
+      "name": "Красноярский край",
+      "to_map_connection": "RU-KYA"
+    },
+    {
+      "name": "Приморский край",
+      "to_map_connection": "RU-PRI"
+    },
+    {
+      "name": "Вологодская область",
+      "to_map_connection": "RU-VLG"
+    },
+    {
+      "name": "Пензенская область",
+      "to_map_connection": "RU-PNZ"
+    },
+    {
+      "name": "Ульяновская область",
+      "to_map_connection": "RU-ULY"
+    },
+    {
+      "name": "Тверская область",
+      "to_map_connection": "RU-TVE"
+    },
+    {
+      "name": "Магаданская область",
+      "to_map_connection": "RU-MAG"
+    },
+    {
+      "name": "Амурская область",
+      "to_map_connection": "RU-AMU"
+    },
+    {
+      "name": "Республика Татарстан",
+      "to_map_connection": "RU-TA"
+    },
+    {
+      "name": "Республика Марий Эл",
+      "to_map_connection": "RU-ME"
+    },
+    {
+      "name": "Свердловская область",
+      "to_map_connection": "RU-SVE"
+    },
+    {
+      "name": "Республика Адыгея",
+      "to_map_connection": "RU-AD"
+    },
+    {
+      "name": "Курская область",
+      "to_map_connection": "RU-KRS"
+    },
+    {
+      "name": "Волгоградская область",
+      "to_map_connection": "RU-VGG"
+    },
+    {
+      "name": "Республика Алтай",
+      "to_map_connection": "RU-AL"
+    },
+    {
+      "name": "Ярославская область",
+      "to_map_connection": "RU-YAR"
+    },
+    {
+      "name": "Калужская область",
+      "to_map_connection": "RU-KLU"
+    },
+    {
+      "name": "Иркутская область",
+      "to_map_connection": "RU-IRK"
+    },
+    {
+      "name": "Республика Ингушетия",
+      "to_map_connection": "RU-IN"
+    },
+    {
+      "name": "Челябинская область",
+      "to_map_connection": "RU-CHE"
+    },
+    {
+      "name": "Московская область",
+      "to_map_connection": "RU-MOS"
+    },
+    {
+      "name": "Алтайский край",
+      "to_map_connection": "RU-ALT"
+    },
+    {
+      "name": "Оренбургская область",
+      "to_map_connection": "RU-ORE"
+    },
+    {
+      "name": "Новосибирская область",
+      "to_map_connection": "RU-NVS"
+    },
+    {
+      "name": "Ивановская область",
+      "to_map_connection": "RU-IVA"
+    },
+    {
+      "name": "Брянская область",
+      "to_map_connection": "RU-BRY"
+    },
+    {
+      "name": "Республика Хакасия",
+      "to_map_connection": "RU-KK"
+    },
+    {
+      "name": "Астраханская область",
+      "to_map_connection": "RU-AST"
+    },
+    {
+      "name": "Республика Коми",
+      "to_map_connection": "RU-KO"
+    },
+    {
+      "name": "Камчатский край",
+      "to_map_connection": "RU-KAM"
+    },
+    {
+      "name": "Республика Калмыкия",
+      "to_map_connection": "RU-KL"
+    },
+    {
+      "name": "Нижегородская область",
+      "to_map_connection": "RU-NIZ"
+    },
+    {
+      "name": "Тульская область",
+      "to_map_connection": "RU-TUL"
+    },
+    {
+      "name": "Калининградская область",
+      "to_map_connection": "RU-KGD"
+    },
+    {
+      "name": "Воронежская область",
+      "to_map_connection": "RU-VOR"
+    },
+    {
+      "name": "Архангельская область",
+      "to_map_connection": "RU-ARK"
+    },
+    {
+      "name": "Республика Башкортостан",
+      "to_map_connection": "RU-BA"
+    },
+    {
+      "name": "Белгородская область",
+      "to_map_connection": "RU-BEL"
+    },
+    {
+      "name": "Смоленская область",
+      "to_map_connection": "RU-SMO"
+    },
+    {
+      "name": "Тюменская область",
+      "to_map_connection": "RU-TYU"
+    },
+    {
+      "name": "Ханты-Мансийский автономный округ",
+      "to_map_connection": "RU-KHM"
+    },
+    {
+      "name": "Костромская область",
+      "to_map_connection": "RU-KOS"
+    },
+    {
+      "name": "Еврейская автономная область",
+      "to_map_connection": "RU-YEV"
+    },
+    {
+      "name": "Сахалинская область",
+      "to_map_connection": "RU-SAK"
+    },
+    {
+      "name": "Владимирская область",
+      "to_map_connection": "RU-VLA"
+    },
+    {
+      "name": "Краснодарский край",
+      "to_map_connection": "RU-KDA"
+    },
+    {
+      "name": "Тамбовская область",
+      "to_map_connection": "RU-TAM"
+    },
+    {
+      "name": "Курганская область",
+      "to_map_connection": "RU-KGN"
+    },
+    {
+      "name": "Хабаровский край",
+      "to_map_connection": "RU-KHA"
+    },
+    {
+      "name": "Ростовская область",
+      "to_map_connection": "RU-ROS"
+    },
+    {
+      "name": "Псковская область",
+      "to_map_connection": "RU-PSK"
+    },
+    {
+      "name": "Саратовская область",
+      "to_map_connection": "RU-SAR"
+    },
+    {
+      "name": "Чукотский автономный округ",
+      "to_map_connection": "RU-CHU"
+    },
+    {
+      "name": "Москва",
+      "to_map_connection": "RU-MOW"
+    },
+    {
+      "name": "Санкт-Петербург",
+      "to_map_connection": "RU-SPE"
+    },
+    {
+      "name": "Республика Кабардино-Балкария",
+      "to_map_connection": "RU-KB"
+    },
+    {
+      "name": "Республика Карачаево-Черкесия",
+      "to_map_connection": "RU-KC"
+    },
+    {
+      "name": "Республика Северная Осетия - Алания",
+      "to_map_connection": "RU-SE"
+    },
+    {
+      "name": "Республика Удмуртия",
+      "to_map_connection": "RU-UD"
+    },
+    {
+      "name": "Республика Чувашия",
+      "to_map_connection": "RU-CU"
+    },
+    {
+      "name": "Республика Чечня",
+      "to_map_connection": "RU-CE"
+    },
+    {
+      "name": "Кемеровская область",
+      "to_map_connection": "RU-KEM"
+    },
+    {
+      "name": "Кировская область",
+      "to_map_connection": "RU-KIR"
+    },
+    {
+      "name": "Республика Мордовия",
+      "to_map_connection": "RU-MO"
+    },
+    {
+      "name": "Республика Карелия",
+      "to_map_connection": "RU-KR"
+    },
+    {
+      "name": "Орловская область",
+      "to_map_connection": "RU-ORL"
+    },
+    {
+      "name": "Ямало-Ненецкий автономный округ",
+      "to_map_connection": "RU-YAN"
+    },
+    {
+      "name": "Ненецкий автономный округ",
+      "to_map_connection": "RU-NEN"
+    },
+    {
+      "name": "Республика Саха (Якутия)",
+      "to_map_connection": "RU-SA"
+    },
+    {
+      "name": "00 Другой регион в зоне покрытия российских операторов связи",
+      "to_map_connection": ""
+    }
+  ],
+  "map_start_date": "2026-06-26T00:00:00+02:00"
+}

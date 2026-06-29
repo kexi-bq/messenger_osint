@@ -1,0 +1,199 @@
+﻿metric_left,metric_right,pearson_r,n_years
+convicted_article_159_total,it_crimes_total,0.9979560938035292,4
+VPN,internet_users,0.9953002868325131,5
+convicted_article_159_total,material_damage_it_or_remote,0.993990813190226,4
+Discord,Telegram,0.9905256607420997,5
+MAX,VK Видео,0.9888006676308052,5
+DeepSeek,VK Видео,0.9826646907596318,5
+criminal_cases_fraud_persons_convicted,criminal_cases_fraud_total,0.9823338618847804,4
+MAX,Rutube,0.9713627922358417,5
+Rutube,VK Видео,0.9619685896621296,5
+DeepSeek,MAX,0.9551266391868423,5
+MAX,convicted_article_159_total,0.9495046824198814,4
+Telegram,convicted_article_159_total,0.9472511940038464,4
+Telegram,internet_users,0.9466044762629741,5
+Telegram,VPN,0.9445605087433441,5
+Discord,internet_users,0.9407212122848807,5
+Instagram,registered_crimes_total,0.9349932991392093,4
+Discord,VPN,0.9332465400470068,5
+ChatGPT,convicted_article_159_total,0.931543520986711,4
+it_crimes_total,material_damage_it_or_remote,0.9299074670554555,5
+ChatGPT,MAX,0.9236427303672752,5
+Discord,convicted_article_159_total,0.921759653210784,4
+convicted_article_159_3_total,registered_crimes_total,0.909638789917136,4
+ChatGPT,Rutube,0.9035656180992729,5
+ChatGPT,VK Видео,0.8978379445409863,5
+DeepSeek,Rutube,0.8978003132538798,5
+Instagram,convicted_article_159_3_total,0.8970796891675936,4
+MAX,VPN,0.8789940327192949,5
+Rutube,VPN,0.8786135969195579,5
+Discord,social_media_users,0.8706383421842596,5
+Telegram,social_media_users,0.8651645919719917,5
+Telegram,material_damage_it_or_remote,0.8620921372589524,5
+VK Видео,convicted_article_159_total,0.8583919035123103,4
+Discord,material_damage_it_or_remote,0.8454992836067899,5
+ChatGPT,Telegram,0.8387195697493978,5
+MAX,internet_users,0.834548965589547,5
+ChatGPT,DeepSeek,0.8301671409908601,5
+Rutube,internet_users,0.8284307693049401,5
+ChatGPT,material_damage_it_or_remote,0.8281522934108019,5
+internet_users,social_media_users,0.8216426187247181,5
+Rutube,Telegram,0.8119066988969842,5
+VK Видео,VPN,0.8072433115832159,5
+MAX,Telegram,0.8058228183925987,5
+ChatGPT,VPN,0.7846851136390488,5
+Discord,Rutube,0.7748871975475374,5
+ChatGPT,Discord,0.7728025716525245,5
+VPN,social_media_users,0.7725450953329442,5
+VPN,convicted_article_159_total,0.7597421476830278,4
+Rutube,convicted_article_159_total,0.7556874494283067,4
+VK Видео,internet_users,0.7517274524419851,5
+Discord,MAX,0.7435970472582398,5
+ChatGPT,internet_users,0.7409469715700355,5
+Instagram,convicted_article_159_6_total,0.7330052707785607,4
+DeepSeek,VPN,0.7282001479703357,5
+Rutube,material_damage_it_or_remote,0.7132368086716285,5
+Telegram,VK Видео,0.7121087485514545,5
+DeepSeek,internet_users,0.6710447283187756,5
+DeepSeek,convicted_article_159_total,0.670381756529855,4
+Discord,it_crimes_total,0.6694934748313722,5
+Discord,VK Видео,0.6427443348853863,5
+Telegram,it_crimes_total,0.6300271458639205,5
+DeepSeek,Telegram,0.5993211645751275,5
+MAX,material_damage_it_or_remote,0.5979592814232191,5
+YouTube,convicted_article_159_total,0.5950537117971002,4
+VK Видео,material_damage_it_or_remote,0.5868688549485378,5
+ChatGPT,it_crimes_total,0.5863947168670078,5
+convicted_article_159_6_total,registered_crimes_total,0.5628098704013471,4
+ChatGPT,social_media_users,0.5279540061164354,5
+DeepSeek,Discord,0.5152900182816652,5
+VPN,material_damage_it_or_remote,0.49729837191066695,5
+MAX,social_media_users,0.4809366924753498,5
+DeepSeek,material_damage_it_or_remote,0.45994277076666457,5
+Rutube,social_media_users,0.43336419880651794,5
+internet_users,material_damage_it_or_remote,0.42933497420291306,5
+Rutube,it_crimes_total,0.4145139182945685,5
+convicted_article_159_3_total,convicted_article_159_6_total,0.3576009824066103,4
+VK Видео,social_media_users,0.3456660488342314,5
+ChatGPT,criminal_cases_fraud_persons_convicted,0.2766154707974247,4
+MAX,it_crimes_total,0.26130620913540215,5
+ChatGPT,criminal_cases_fraud_total,0.2610699071181835,4
+DeepSeek,social_media_users,0.2513911907210296,5
+VK Видео,it_crimes_total,0.24813284792239293,5
+Instagram,YouTube,0.22925537146479497,5
+criminal_cases_fraud_total,registered_crimes_total,0.1915188958589707,4
+VPN,it_crimes_total,0.1777692459338527,5
+YouTube,convicted_article_159_6_total,0.173668736133441,4
+criminal_cases_fraud_persons_convicted,registered_crimes_total,0.1164131337243512,4
+internet_users,it_crimes_total,0.11036019582936968,5
+convicted_article_159_total,criminal_cases_fraud_persons_convicted,0.1071344899089797,4
+DeepSeek,it_crimes_total,0.10351793557700552,5
+YouTube,social_media_users,0.08836874137479915,5
+convicted_article_159_3_total,criminal_cases_fraud_total,0.0596412993494382,4
+convicted_article_159_total,criminal_cases_fraud_total,0.0335302808941564,4
+criminal_cases_fraud_total,it_crimes_total,0.0253111087228369,4
+criminal_cases_fraud_total,material_damage_it_or_remote,-0.0204211866033694,4
+VPN,convicted_article_159_6_total,-0.0478715111271102,4
+Telegram,criminal_cases_fraud_persons_convicted,-0.0708577355112295,4
+criminal_cases_fraud_persons_convicted,it_crimes_total,-0.0744733555492632,4
+convicted_article_159_3_total,criminal_cases_fraud_persons_convicted,-0.0769686278649755,4
+criminal_cases_fraud_persons_convicted,material_damage_it_or_remote,-0.1199889857240846,4
+Instagram,criminal_cases_fraud_total,-0.1687957136091567,4
+Discord,criminal_cases_fraud_persons_convicted,-0.1819812244912501,4
+MAX,criminal_cases_fraud_persons_convicted,-0.1838225454146346,4
+Telegram,criminal_cases_fraud_total,-0.1854235225167667,4
+YouTube,criminal_cases_fraud_persons_convicted,-0.1862353727720661,4
+YouTube,it_crimes_total,-0.18785011109228808,5
+Discord,YouTube,-0.22013667410210758,5
+Instagram,criminal_cases_fraud_persons_convicted,-0.2400813316740323,4
+MAX,criminal_cases_fraud_total,-0.2726977133252717,4
+Discord,criminal_cases_fraud_total,-0.2929415091332831,4
+Telegram,YouTube,-0.318366532664045,5
+VPN,criminal_cases_fraud_persons_convicted,-0.3301881367421075,4
+Discord,convicted_article_159_6_total,-0.3559320463424598,4
+YouTube,criminal_cases_fraud_total,-0.3593734741436952,4
+VK Видео,criminal_cases_fraud_persons_convicted,-0.360830157219741,4
+YouTube,internet_users,-0.36285745282944826,5
+VK Видео,criminal_cases_fraud_total,-0.3787555275663496,4
+Rutube,convicted_article_159_6_total,-0.4019878281832141,4
+Telegram,convicted_article_159_6_total,-0.409808293632562,4
+DeepSeek,convicted_article_159_6_total,-0.4216370213557839,4
+convicted_article_159_6_total,criminal_cases_fraud_persons_convicted,-0.4282859081376115,4
+DeepSeek,Instagram,-0.4393357069738281,5
+VPN,YouTube,-0.44130879523701705,5
+MAX,convicted_article_159_6_total,-0.4623168863193495,4
+VPN,criminal_cases_fraud_total,-0.4686210844105063,4
+convicted_article_159_6_total,criminal_cases_fraud_total,-0.4852173528873317,4
+DeepSeek,convicted_article_159_3_total,-0.4990231596876033,4
+YouTube,material_damage_it_or_remote,-0.5259588840677517,5
+Rutube,criminal_cases_fraud_persons_convicted,-0.5459257699349445,4
+Instagram,VK Видео,-0.5643154052662096,5
+Rutube,criminal_cases_fraud_total,-0.5647524005413682,4
+VK Видео,convicted_article_159_6_total,-0.572179410140978,4
+DeepSeek,criminal_cases_fraud_total,-0.581148029759975,4
+DeepSeek,criminal_cases_fraud_persons_convicted,-0.5936862540785172,4
+Rutube,convicted_article_159_3_total,-0.6338173269076626,4
+Instagram,Rutube,-0.6580027129922618,5
+Instagram,MAX,-0.6593806127779644,5
+YouTube,registered_crimes_total,-0.6603123802919387,4
+convicted_article_159_6_total,convicted_article_159_total,-0.6801719377979587,4
+VK Видео,convicted_article_159_3_total,-0.7003922147720203,4
+ChatGPT,YouTube,-0.717208009673277,5
+ChatGPT,convicted_article_159_3_total,-0.7213227014670971,4
+Instagram,VPN,-0.743004025671526,5
+Instagram,internet_users,-0.7443064142393698,5
+Rutube,YouTube,-0.7577968519298558,5
+DeepSeek,registered_crimes_total,-0.7916246848530775,4
+MAX,YouTube,-0.808505022079112,5
+Instagram,social_media_users,-0.8141206974175924,5
+ChatGPT,Instagram,-0.8416011277491483,5
+VPN,registered_crimes_total,-0.8484582021878329,4
+convicted_article_159_6_total,material_damage_it_or_remote,-0.8549841090782223,4
+YouTube,convicted_article_159_3_total,-0.8569958690663851,4
+ChatGPT,registered_crimes_total,-0.8580663617858799,4
+Rutube,registered_crimes_total,-0.8707368187316834,4
+convicted_article_159_6_total,it_crimes_total,-0.8778031444547824,4
+VK Видео,YouTube,-0.8836907600612398,5
+Discord,Instagram,-0.8964039144184581,5
+ChatGPT,convicted_article_159_6_total,-0.9001692245067515,4
+VPN,convicted_article_159_3_total,-0.905847416239592,4
+Instagram,it_crimes_total,-0.9070510246085874,5
+convicted_article_159_3_total,convicted_article_159_total,-0.9153157388866612,4
+Instagram,Telegram,-0.917910143838707,5
+MAX,convicted_article_159_3_total,-0.925992981734542,4
+VK Видео,registered_crimes_total,-0.9300329198497874,4
+DeepSeek,YouTube,-0.9307541707122489,5
+it_crimes_total,registered_crimes_total,-0.9478165852435648,4
+Instagram,material_damage_it_or_remote,-0.9518429197721581,5
+Discord,convicted_article_159_3_total,-0.9565775642665592,4
+material_damage_it_or_remote,registered_crimes_total,-0.9614018517006456,4
+Discord,registered_crimes_total,-0.969521312277932,4
+Telegram,registered_crimes_total,-0.970272602598842,4
+convicted_article_159_total,registered_crimes_total,-0.97449292954524,4
+convicted_article_159_3_total,it_crimes_total,-0.9768353698057004,4
+Telegram,convicted_article_159_3_total,-0.979127118984637,4
+convicted_article_159_3_total,material_damage_it_or_remote,-0.9855976908287588,4
+Instagram,convicted_article_159_total,-0.9907359550301408,4
+MAX,registered_crimes_total,-0.9931408969016132,4
+group_id,registered_crimes_total,,4
+criminal_cases_fraud_total,group_id,,4
+criminal_cases_fraud_persons_convicted,group_id,,4
+convicted_article_159_total,group_id,,4
+convicted_article_159_3_total,group_id,,4
+convicted_article_159_6_total,group_id,,4
+VPN,group_id,,5
+Telegram,group_id,,5
+YouTube,group_id,,5
+Discord,group_id,,5
+Instagram,group_id,,5
+group_id,it_crimes_total,,5
+group_id,material_damage_it_or_remote,,5
+group_id,social_media_users,,5
+group_id,internet_users,,5
+ChatGPT,group_id,,5
+DeepSeek,group_id,,5
+Rutube,group_id,,5
+VK Видео,group_id,,5
+MAX,group_id,,5
+it_crimes_total,social_media_users,,5
+material_damage_it_or_remote,social_media_users,,5

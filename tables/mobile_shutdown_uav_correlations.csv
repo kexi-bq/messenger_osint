@@ -1,0 +1,16 @@
+﻿scope,region_group,x_metric,y_metric,lag_days,direction,pearson_r,spearman_r,n_obs,analysis_period_start,analysis_period_end
+national_daily,all_regions,regions_with_shutdown,uav_reports_total,0,uav_before_shutdown_when_lag_positive,0.048383928052563266,0.06641377096962206,283,2025-09-18,2026-06-27
+national_daily,all_regions,regions_with_shutdown,uav_reports_total,1,uav_before_shutdown_when_lag_positive,0.1213210813105718,0.12387330939276153,282,2025-09-18,2026-06-27
+national_daily,all_regions,regions_with_shutdown,uav_reports_total,3,uav_before_shutdown_when_lag_positive,0.04387572344292048,0.002480525884398498,280,2025-09-18,2026-06-27
+national_daily,all_regions,regions_with_shutdown,uav_reports_total,7,uav_before_shutdown_when_lag_positive,-0.035639125869911935,-0.07778764910935004,276,2025-09-18,2026-06-27
+national_daily,all_regions,regions_with_shutdown,uav_reports_total,14,uav_before_shutdown_when_lag_positive,-0.01836515215776055,-0.02915761164209189,269,2025-09-18,2026-06-27
+region_day_panel,regular_shutdown_regions,mobile_shutdown_flag,uav_reports_total,0,uav_before_shutdown_when_lag_positive,0.002150845452874033,0.015730395799041473,6509,2025-09-18,2026-06-27
+region_day_panel,regular_shutdown_regions,mobile_shutdown_flag,uav_reports_total,1,uav_before_shutdown_when_lag_positive,0.011134397486687214,0.012783878148559493,6486,2025-09-18,2026-06-27
+region_day_panel,regular_shutdown_regions,mobile_shutdown_flag,uav_reports_total,3,uav_before_shutdown_when_lag_positive,0.01514594532762975,0.019849069055205965,6440,2025-09-18,2026-06-27
+region_day_panel,regular_shutdown_regions,mobile_shutdown_flag,uav_reports_total,7,uav_before_shutdown_when_lag_positive,0.0011703391668482313,0.006240832993440942,6348,2025-09-18,2026-06-27
+region_day_panel,regular_shutdown_regions,mobile_shutdown_flag,uav_reports_total,14,uav_before_shutdown_when_lag_positive,-0.00018772313996047986,0.008835632522710132,6187,2025-09-18,2026-06-27
+region_day_panel,rare_shutdown_regions,mobile_shutdown_flag,uav_reports_total,0,uav_before_shutdown_when_lag_positive,0.09918356879462335,0.15845907805079337,21508,2025-09-18,2026-06-27
+region_day_panel,rare_shutdown_regions,mobile_shutdown_flag,uav_reports_total,1,uav_before_shutdown_when_lag_positive,0.099871384161058,0.16276476306770396,21432,2025-09-18,2026-06-27
+region_day_panel,rare_shutdown_regions,mobile_shutdown_flag,uav_reports_total,3,uav_before_shutdown_when_lag_positive,0.09797087349613276,0.15720386585363122,21280,2025-09-18,2026-06-27
+region_day_panel,rare_shutdown_regions,mobile_shutdown_flag,uav_reports_total,7,uav_before_shutdown_when_lag_positive,0.09770534307594432,0.15333226829771035,20976,2025-09-18,2026-06-27
+region_day_panel,rare_shutdown_regions,mobile_shutdown_flag,uav_reports_total,14,uav_before_shutdown_when_lag_positive,0.09654342579760497,0.14785309255204424,20444,2025-09-18,2026-06-27
