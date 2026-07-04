@@ -721,6 +721,17 @@ def build_max_pages(pages: list[ChartPage]) -> None:
     )
 
 
+def append_external_pages(pages: list[ChartPage]) -> None:
+    external = [
+        ("google_trends_whatsapp_dashboard", "Google Trends: WhatsApp", "Platforms"),
+        ("whatsapp_vs_block_query_dashboard", "WhatsApp vs block-query", "Platforms"),
+    ]
+    for slug, title, category in external:
+        path = GRAPHS_DIR / f"{slug}.html"
+        if path.exists():
+            pages.append(ChartPage(slug=slug, title=title, category=category, path=path))
+
+
 def build_gallery(pages: list[ChartPage]) -> None:
     pages_sorted = sorted(pages, key=lambda item: (item.category, item.title))
     if not pages_sorted:
@@ -889,6 +900,7 @@ def main() -> None:
     build_tgstat_pages(pages)
     build_mobile_uav_pages(pages)
     build_max_pages(pages)
+    append_external_pages(pages)
     build_gallery(pages)
 
 

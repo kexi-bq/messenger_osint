@@ -2,10 +2,15 @@
 Thumbs.db
 *.pyc
 __pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .venv/
 venv/
+.envrc
 .env
 .env.*
+*.env
 !.env.example
 *.pem
 *.key
@@ -17,6 +22,10 @@ venv/
 *.sqlite
 *.db
 *.log
+logs/
+*.tmp
+~$*
+.cache/
 cookies.txt
 cookie.txt
 *.cookie
@@ -31,6 +40,9 @@ session*
 .python-version
 .idea/
 .vscode/
+node_modules/
+dist/
+build/
 raw_sources/telegram/
 raw_sources/telegram/*.session
 raw_sources/telegram/*.session-*
